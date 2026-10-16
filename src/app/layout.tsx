@@ -43,6 +43,9 @@ export const metadata: Metadata = {
     siteName: 'Apex Tech Institute',
     type: 'website',
   },
+  verification: {
+    google: 'Pnd_y2qFqHoLQy8giVI0dIRc5zTDquTbiLkySF70Z1k',
+  },
 };
 
 export default async function RootLayout({
